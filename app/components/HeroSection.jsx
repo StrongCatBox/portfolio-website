@@ -14,7 +14,7 @@ const HeroSection = () => {
         <div className="grid grid-cols-1 sm:grid-cols-12">
             <div className="col-span-7 place-self-center text-center sm:test-left">
                 <h1 className="text-white mb-4 text-4xl sm:test-5xl lg:text-6xl font-extrabold">
-                    <span className="text-transparent bg-clip-text bg-gradient-to-r from-red-500 to-pink-600">Hello, I'm {" "}
+                    <span className="text-transparent bg-clip-text bg-gradient-to-r from-red-500 to-pink-600">Hello, I&apos;m {" "}
                     </span>
                     <br></br>
                     <TypeAnimation
@@ -34,7 +34,7 @@ const HeroSection = () => {
       repeat={Infinity}
     /></h1>
                 <p className='text-[#ADB7BE] text-base sm:text-lg mb-6 lg:text-xl'>
-                Welcome! I'm a web developer passionate about coding. Explore my projects and join me as I strive for excellence in web development. Let's create something amazing together!
+                Welcome! I&apos;m a web developer passionate about coding. Explore my projects and join me as I strive for excellence in web development. Let&apos;s create something amazing together!
                     </p>
                     <div>
                         <button className='px-6 py-3 w-full sm:w-fit rounded-full mr-4 bg-gradient-to-br from-pink-600 via-red-400 to-red-600  hover:bg-slate-200 text-white'>
